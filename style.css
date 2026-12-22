@@ -71,10 +71,11 @@ footer p{max-width:34em;margin-top:14px}
 .mail{display:inline-block;font-size:clamp(21px,4.6vw,54px);margin:32px 0 18px;text-decoration-thickness:3px;text-underline-offset:.16em}
 .disc button{text-decoration:underline;text-underline-offset:4px;padding:10px 0;margin-right:12px;font-weight:600}
 
+@media(max-width:1240px){.demo{min-height:0}.demo img{object-fit:contain}.said .txt{padding-top:28px}}
 @media(max-width:900px){
  .hero,.lead-case,.split{grid-template-columns:minmax(0,1fr)}
  .hero{padding-block:24px 72px}
- .demo{min-height:420px}
+
  .lead-case>div:first-child{max-width:400px}
  .three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;margin-inline:calc(-1*clamp(20px,4vw,48px));padding-inline:clamp(20px,4vw,48px);scroll-padding-inline:20px}
  .three article{flex:0 0 min(78vw,320px);scroll-snap-align:start}
